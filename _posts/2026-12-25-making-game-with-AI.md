@@ -11,4 +11,4 @@ I decided to make a game with AI to get more familiar with working alongside it.
 
 After a couple of hours, it created a working prototype really quickly. I spent a little bit of time polishing it and tried a few different things, like porting it to Unreal and adding touch controls, and now we have this:  
 
-https://gyedo.github.io/wildlands/
+[https://gyedo.github.io/wildlands/](https://gyedo.github.io/wildlands/)
