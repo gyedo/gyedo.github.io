@@ -4,13 +4,13 @@ title: Games
 permalink: /games/
 ---
 
-Web games I've made. They all run in the browser, with nothing to install.
+Web games I made with AI. All three were built by working alongside AI tools, and they run right in the browser with nothing to install.
 
 ## [Wildlands](https://gyedo.github.io/wildlands/)
 
 [![Wildlands: the hero on a dirt path, looking toward a village, ruins and a snowy mountain]({{ site.baseurl }}/images/game_wildlands.jpg)](https://gyedo.github.io/wildlands/)
 
-An open-world 3D adventure. The wind is fading, and it's up to you to bring it back: explore the land, take on quests, hunt for hidden chests, and fight with sword and shield. I wrote about [how I made it with AI]({{ site.baseurl }}/making-game-with-AI/).
+An open-world 3D adventure. The wind is fading, and it's up to you to bring it back: explore the land, take on quests, hunt for hidden chests, and fight with sword and shield. I wrote about [how I made it]({{ site.baseurl }}/making-game-with-AI/).
 
 ## [Mini Sudoku](https://gyedo.github.io/mini-sudoku/)
 
