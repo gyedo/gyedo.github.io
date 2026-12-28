@@ -203,38 +203,47 @@ img {
 .site-description {
   margin: -5px 0 0 0;
   color: $gray;
-  font-size: 15px;
+  font-size: 16px;
 
   @include mobile {
     margin: 3px 0;
-    font-size: 16px;
   }
 }
 
 nav {
-  display: flex; // keeps all links on one line beside the site name
-  gap: 15px;
+  display: flex;
+  gap: 8px;
   float: right;
-  margin-top: 23px; // @TODO: Vertically middle align
-  font-family: $helveticaNeue;
-  font-size: 16px;
+  margin-top: 36px; // lines the icons up with the site description
+  margin-right: -8px; // cancels the last icon's padding
 
   @include mobile {
     float: none;
+    justify-content: center;
     margin-top: 9px;
-    display: block;
+    margin-right: 0;
   }
 
   a {
+    display: block;
+    padding: 6px;
     color: $darkGray;
-    text-align: right;
-    font-weight: 300;
-    letter-spacing: 1px;
 
     @include mobile {
-      margin: 0 10px;
+      padding: 10px;
       color: $blue;
     }
+  }
+
+  svg {
+    display: block;
+    width: 24px;
+    height: 24px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
   }
 }
 
