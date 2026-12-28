@@ -14,24 +14,24 @@ Recipient of multiple Technical Achievement, Technical Initiative, and Ingenuity
 
 ### Projects
 #### DreamWorks  
-• Donkey (2028)  
-• "DreamWorks How to Train Your Dragon: Flight Academy" at The Universal Sphere™  
-• Shrek 5 (2027)  
-• Kung Fu Panda 4 (2024)  
-• Puss in Boots: The Last Wish (2022)  
-• The Croods: A New Age (2020)  
-• Abominable (2019)  
-• How to Train Your Dragon: The Hidden World (2019)  
-• Bilby (2018)  
-• Captain Underpants: The First Epic Movie (2017)  
-• DreamPlace: Adventure to Santa  
+• [Donkey](https://en.wikipedia.org/wiki/Shrek_%28franchise%29#Donkey_%282028%29) (2028)  
+• ["DreamWorks How to Train Your Dragon: Flight Academy" at The Universal Sphere™](https://comcastcentercampus.com/how-to-train-your-dragon/)  
+• [Shrek 5](https://en.wikipedia.org/wiki/Shrek_5) (2027)  
+• [Kung Fu Panda 4](https://en.wikipedia.org/wiki/Kung_Fu_Panda_4) (2024)  
+• [Puss in Boots: The Last Wish](https://en.wikipedia.org/wiki/Puss_in_Boots:_The_Last_Wish) (2022)  
+• [The Croods: A New Age](https://en.wikipedia.org/wiki/The_Croods:_A_New_Age) (2020)  
+• [Abominable](https://en.wikipedia.org/wiki/Abominable_%282019_film%29) (2019)  
+• [How to Train Your Dragon: The Hidden World](https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon:_The_Hidden_World) (2019)  
+• [Bilby](https://en.wikipedia.org/wiki/Bilby_%28film%29) (2018)  
+• [Captain Underpants: The First Epic Movie](https://en.wikipedia.org/wiki/Captain_Underpants:_The_First_Epic_Movie) (2017)  
+• [DreamPlace: Adventure to Santa](https://www.behance.net/gallery/64882417/DreamWorks-DreamPlace-Santa-Experience)  
 
 #### Disney  
-• Playmation  
-• Club Penguin  
-• World of Cars Online  
-• Pirates of the Caribbean Online  
-• Toontown Online  
+• [Playmation](https://en.wikipedia.org/wiki/Playmation)  
+• [Club Penguin](https://en.wikipedia.org/wiki/Club_Penguin)  
+• [World of Cars Online](https://en.wikipedia.org/wiki/The_World_of_Cars_Online)  
+• [Pirates of the Caribbean Online](https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean_Online)  
+• [Toontown Online](https://en.wikipedia.org/wiki/Toontown_Online)  
 
 ### Contact me
 
