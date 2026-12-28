@@ -15,7 +15,7 @@ Recipient of multiple Technical Achievement, Technical Initiative, and Ingenuity
 ### Projects
 #### DreamWorks  
 • [Donkey](https://en.wikipedia.org/wiki/Shrek_%28franchise%29#Donkey_%282028%29) (2028)  
-• ["DreamWorks How to Train Your Dragon: Flight Academy" at The Universal Sphere™](https://comcastcentercampus.com/how-to-train-your-dragon/)  
+• ["DreamWorks How to Train Your Dragon: Flight Academy" at The Universal Sphere™](https://corporate.comcast.com/press/releases/soar-into-the-isle-of-berk-comcast-dreamworks-how-to-train-your-dragon-flight-academy-universal-sphere)  
 • [Shrek 5](https://en.wikipedia.org/wiki/Shrek_5) (2027)  
 • [Kung Fu Panda 4](https://en.wikipedia.org/wiki/Kung_Fu_Panda_4) (2024)  
 • [Puss in Boots: The Last Wish](https://en.wikipedia.org/wiki/Puss_in_Boots:_The_Last_Wish) (2022)  
