@@ -3,7 +3,7 @@ layout: post
 title: Making a Game with AI
 ---
 
-I decided to make a game with AI to get more familiar with working alongside it. So I gave Calaude this prompt:  
+I decided to make a game with AI to get more familiar with working alongside it. So I gave Claude this prompt:  
 
 > Let's create an open-world RPG game like The Legend of Zelda: Breath of the Wild. Use Blender to create the 3D assets and world, and create a source asset folder in the project directory so we can manually edit them if needed. The game will run in a web browser. Its visual style should be similar to Zelda's stylized 3D look, but the model and asset quality need to be high. Let's create agents for the work, such as asset-maker, game-engine-builder, game-play-designer, pr-reviewer, etc.
 
